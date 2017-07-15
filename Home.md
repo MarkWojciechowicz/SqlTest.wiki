@@ -2,7 +2,7 @@
 SqlTest provides the scaffolding to write tests for SQL Server and SSIS in C# using nunit or another test harness.  
 
 ## Classes
-SqlTestTarget  
+[SqlTestTarget](https://github.com/MarkWojciechowicz/SqlTest/wiki/SqlTestTarget)  
 SsisTestTarget  
 
 ## Examples
@@ -18,13 +18,14 @@ The following example shows a SQL Test class.  Note that the setup and teardown 
     public class CustomerLoad
     {
             TransactionScope scope;
-		SqlTest.SqlTestTarget dataWarehouseDb;
+		SqlTestTarget dataWarehouseDb;
+                SqlTestTarget staging;
 
         [SetUp]
         public void Setup()
         {
             scope = new TransactionScope();
-	        dataWarehouseDb = new SqlTest.SqlTestTarget("DataWarehouse");
+	        dataWarehouseDb = new SqlTestTarget("DataWarehouse");
             staging= new SqlTest.SqlTestTarget("Staging");
         }
 
