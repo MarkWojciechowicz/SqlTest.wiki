@@ -17,19 +17,13 @@ Represents a way to connect to an operate on a SQL database for testing.
 
 **Methods**  
 
-    ExecuteAdhoc(string sql)
-
-    GetActual(string sql)
-
-    InsertOneRow(string dbName, string schemaAndTable) _Not yet implemented_
-
-    CreateFakeTableShell(string schemaAndTableName, Boolean keepIdentity = false)
-
-    DropFakeTable(string schemaAndTableName, string getActualSql = "")
-
-    CreateFakeView(string schemaAndVew)
-
-    DropFakeView(string schemaAndView)
+ - [ExecuteAdhoc(string sql)](https://github.com/MarkWojciechowicz/SqlTest/wiki/SqlTestTarget.ExecuteAdhoc)
+ - GetActual(string sql)
+ - InsertOneRow(string dbName, string schemaAndTable) _Not yet implemented_
+ - CreateFakeTableShell(string schemaAndTableName, Boolean keepIdentity = false)
+ - DropFakeTable(string schemaAndTableName, string getActualSql = "")
+ - CreateFakeView(string schemaAndVew)
+ - DropFakeView(string schemaAndView)
 
 **Example**
 
