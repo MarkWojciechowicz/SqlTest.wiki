@@ -17,7 +17,7 @@ Represents a way to connect to an operate on a SQL database for testing.
 
 **Methods**  
 
- - CreateFakeTableShell(string schemaAndTableName, Boolean keepIdentity = false)
+ - [CreateFakeTableShell(string schemaAndTableName, Boolean keepIdentity = false)](https://github.com/MarkWojciechowicz/SqlTest/wiki/SqlTestTarget.CreateFakeTableShell)
  - CreateFakeView(string schemaAndVew)
  - DropFakeTable(string schemaAndTableName, string getActualSql = "")
  - DropFakeView(string schemaAndView)
