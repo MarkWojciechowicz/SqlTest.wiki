@@ -1,4 +1,4 @@
-# ExecuteAdhoc Method
+## ExecuteAdhoc Method
 Used to execute any sql statement for the setup, teardown or test action.
 
     ExecuteAdhoc(string sql)
