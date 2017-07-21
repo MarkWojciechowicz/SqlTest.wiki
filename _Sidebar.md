@@ -6,3 +6,4 @@
      - [CreateFakeView](https://github.com/MarkWojciechowicz/SqlTest/wiki/CreateFakeView)
      - [DropFakeView](https://github.com/MarkWojciechowicz/SqlTest/wiki/DropFakeView)
      - [ExecuteAdhoc](https://github.com/MarkWojciechowicz/SqlTest/wiki/ExecuteAdhoc)
+     - [GetActual](https://github.com/MarkWojciechowicz/SqlTest/wiki/GetActual)
