@@ -7,3 +7,6 @@
      - [[DropFakeView|DropFakeView]]
      - [[ExecuteAdhoc|ExecuteAdhoc]]
      - [[GetActual|GetActual]]
+   - [[SsisTestTarget|SsisTestTarget]]
+     - [[ExecutePackage - File|ExecutePackage_FromFileSystem]]
+     - [[ExecutePackage - Catalog|ExecutePackage_FromCatalog]]
