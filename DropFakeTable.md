@@ -1,4 +1,4 @@
-# DropFakeTable Method
+## DropFakeTable Method
 Drops a fake fable and renames the faked table back to it's original name. Optionally, it will retrieve a scalar value from the fake before dropping it. Returns an object with that value.
 
     DropFakeTable(string schemaAndTableName, string getActualSql = "")
