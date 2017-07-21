@@ -19,7 +19,7 @@ Represents a way to connect to an operate on a SQL database for testing.
 
  - [CreateFakeTableShell(string schemaAndTableName, Boolean keepIdentity = false)](https://github.com/MarkWojciechowicz/SqlTest/wiki/CreateFakeTableShell)
  - [CreateFakeView(string schemaAndVew)](https://github.com/MarkWojciechowicz/SqlTest/wiki/CreateFakeView)
- - DropFakeTable(string schemaAndTableName, string getActualSql = "")
+ - [DropFakeTable(string schemaAndTableName, string getActualSql = "")](https://github.com/MarkWojciechowicz/SqlTest/wiki/DropFakeTable)
  - DropFakeView(string schemaAndView)
  - [ExecuteAdhoc(string sql)](https://github.com/MarkWojciechowicz/SqlTest/wiki/ExecuteAdhoc)
  - GetActual(string sql)
