@@ -22,7 +22,7 @@ Represents a way to connect to an operate on a SQL database for testing.
  - [DropFakeTable(string schemaAndTableName, string getActualSql = "")](https://github.com/MarkWojciechowicz/SqlTest/wiki/DropFakeTable)
  - [DropFakeView(string schemaAndView)](https://github.com/MarkWojciechowicz/SqlTest/wiki/DropFakeView)
  - [ExecuteAdhoc(string sql)](https://github.com/MarkWojciechowicz/SqlTest/wiki/ExecuteAdhoc)
- - GetActual(string sql)
+ - [GetActual(string sql)](https://github.com/MarkWojciechowicz/SqlTest/wiki/GetActual)
  - InsertOneRow(string dbName, string schemaAndTable) _Not yet implemented_
 
 **Example**
