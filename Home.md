@@ -2,8 +2,8 @@
 SqlTest provides the scaffolding to write tests for SQL Server and SSIS in C# using nunit or another test harness.  
 
 ## Classes
-[SqlTestTarget](https://github.com/MarkWojciechowicz/SqlTest/wiki/SqlTestTarget)  
-SsisTestTarget  
+[[SqlTestTarget|SqlTestTarget]]  
+[[SsisTestTarget|SsisTestTarget]]
 
 ## Examples
 The following example shows a SQL Test class.  Note that the setup and teardown methods are used to create and rollback each test in a transaction.  This is a function of the test harness (nunit) which will call the setup method before each test and the teardown after each test.  Because tests are rolled back, they can be written in a destructive way in order to create a consistent setup - truncating or faking tables and views and inserting data.  
