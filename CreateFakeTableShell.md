@@ -1,4 +1,4 @@
-# CreateFakeTableShell Method
+## CreateFakeTableShell Method
 Used to create a copy of a table as a fake for unit testing.  When a table is faked, the original table is renamed to \<table name>_Faked.  The fake table is a copy of the original, but it does not have indexes and all of the columns are made nullable.  Default constraints are retained and renamed \<constraint name>_Faked.  The identity column can optionally be retained as well.  
 
 The purpose of a fake table in unit testing is to make setup easier so that you can quickly get to the point of a test.  With a fake, columns that are not part of the test do not need data inserted in them and foreign key relationships do not need to be managed.  This can help to avoid inserting data into several related tables that are not directly involved in the test. 
