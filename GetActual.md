@@ -5,7 +5,7 @@ Fetches a scalar value for testing a unit test result
 
  - _sql_: a string that is the SQL to be executed to fetch the result.  
 
-Note: this uses the [OleDbCommand.ExecuteScalar](https://msdn.microsoft.com/en-us/library/system.data.oledb.oledbcommand.executescalar(v=vs.110).aspx) method, which states: "The first column of the first row in the result set, or a null reference if the result set is empty."  Be careful for how the sql statement is constructed if multiple rows can be returned.  It would be advised to do `Top(1) MyColumn ... Order by MyColumn` and force the order by to return the incorrect result if two are possible.  See Examples below.  
+> Note: this uses the [OleDbCommand.ExecuteScalar](https://msdn.microsoft.com/en-us/library/system.data.oledb.oledbcommand.executescalar(v=vs.110).aspx) method, which states: "The first column of the first row in the result set, or a null reference if the result set is empty."  Be careful for how the sql statement is constructed if multiple rows can be returned.  It would be advised to do `Top(1) MyColumn ... Order by MyColumn` and force the order by to return the incorrect result if two are possible.  See [[Examples|Examples]] below.  
  
 **Return Value**
 Type: System.Object
