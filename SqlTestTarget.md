@@ -17,13 +17,13 @@ Represents a way to connect to an operate on a SQL database for testing.
 
 **Methods**  
 
- - [CreateFakeTableShell(string schemaAndTableName, Boolean keepIdentity = false)](https://github.com/MarkWojciechowicz/SqlTest/wiki/CreateFakeTableShell)
- - [CreateFakeView(string schemaAndVew)](https://github.com/MarkWojciechowicz/SqlTest/wiki/CreateFakeView)
- - [DropFakeTable(string schemaAndTableName, string getActualSql = "")](https://github.com/MarkWojciechowicz/SqlTest/wiki/DropFakeTable)
- - [DropFakeView(string schemaAndView)](https://github.com/MarkWojciechowicz/SqlTest/wiki/DropFakeView)
- - [ExecuteAdhoc(string sql)](https://github.com/MarkWojciechowicz/SqlTest/wiki/ExecuteAdhoc)
- - [GetActual(string sql)](https://github.com/MarkWojciechowicz/SqlTest/wiki/GetActual)
- - InsertOneRow(string dbName, string schemaAndTable) _Not yet implemented_
+ - [[CreateFakeTableShell(string schemaAndTableName, Boolean keepIdentity = false)|CreateFakeTableShell]]
+ - [[CreateFakeView(string schemaAndVew)|CreateFakeView]]
+ - [[DropFakeTable(string schemaAndTableName, string getActualSql = "")|DropFakeTable]]
+ - [[DropFakeView(string schemaAndView)|DropFakeView]]
+ - [[ExecuteAdhoc(string sql)|ExecuteAdhoc]]
+ - [[GetActual(string sql)|GetActual]]
+ - [[InsertOneRow(string dbName, string schemaAndTable)|InsertOneRow]] _Not yet implemented_
 
 **Example**
 
