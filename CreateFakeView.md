@@ -1,4 +1,4 @@
-# CreateFakeView Method
+## CreateFakeView Method
 Renames the target view as \<view name>_faked and creates a table based off of the metadata of the view.  All columns are nullable.  Faking a view in a unit test is a quick setup method to avoid inserting rows into all the participating tables.  This makes sense when your view is a data source and not the subject of the test.
 
     CreateFakeView(string schemaAndVew)
